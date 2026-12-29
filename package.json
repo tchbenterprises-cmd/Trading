@@ -1,0 +1,23 @@
+
+{
+  "name": "trading-dashboard",
+  "version": "1.0.0",
+  "description": "Personal Trading Dashboard",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^39.0.0",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+  "appId": "com.local.tradingdashboard",
+  "productName": "Trading Dashboard",
+  "mac": {
+    "target": "dmg",
+    "icon": "icon.icns"
+  }
+}
+}
